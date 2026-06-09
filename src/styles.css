@@ -1,0 +1,186 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Inter', system-ui, sans-serif;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-glow: var(--primary-glow);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-navy: var(--navy);
+  --color-navy-foreground: var(--navy-foreground);
+  --color-gold: var(--gold);
+  --color-cta: var(--cta);
+  --color-cta-foreground: var(--cta-foreground);
+  --color-cta-hover: var(--cta-hover);
+
+  --shadow-elegant: 0 10px 40px -10px color-mix(in oklab, var(--primary) 25%, transparent);
+  --shadow-glow: 0 0 60px color-mix(in oklab, var(--primary-glow) 35%, transparent);
+  --shadow-card: 0 4px 24px -4px oklch(0.2 0.05 250 / 0.08);
+  --shadow-cta: 0 8px 24px -8px color-mix(in oklab, var(--cta) 50%, transparent);
+
+  --gradient-primary: linear-gradient(135deg, var(--navy), var(--primary));
+  --gradient-hero: linear-gradient(135deg, oklch(0.18 0.06 255) 0%, oklch(0.26 0.10 255) 55%, oklch(0.40 0.16 252) 100%);
+  --gradient-subtle: linear-gradient(180deg, var(--background), oklch(0.97 0.01 250));
+}
+
+:root {
+  --radius: 0.75rem;
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.18 0.04 255);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.18 0.04 255);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.18 0.04 255);
+
+  /* Corporate blue (institutional, dominant) */
+  --primary: oklch(0.40 0.16 255);
+  --primary-foreground: oklch(0.99 0 0);
+  --primary-glow: oklch(0.60 0.18 250);
+
+  --navy: oklch(0.22 0.08 255);
+  --navy-foreground: oklch(0.99 0 0);
+
+  --gold: oklch(0.78 0.13 80);
+
+  /* Corporate red (CTA / accent only) */
+  --cta: oklch(0.55 0.22 27);
+  --cta-foreground: oklch(0.99 0 0);
+  --cta-hover: oklch(0.48 0.22 27);
+
+  --secondary: oklch(0.97 0.005 250);
+  --secondary-foreground: oklch(0.22 0.08 255);
+  --muted: oklch(0.96 0.005 250);
+  --muted-foreground: oklch(0.45 0.02 255);
+  --accent: oklch(0.95 0.02 248);
+  --accent-foreground: oklch(0.22 0.08 255);
+  --destructive: oklch(0.55 0.22 27);
+  --destructive-foreground: oklch(0.99 0 0);
+  --border: oklch(0.91 0.008 250);
+  --input: oklch(0.91 0.008 250);
+  --ring: oklch(0.55 0.22 27);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    font-feature-settings: 'cv11', 'ss01';
+  }
+  h1, h2, h3, h4 {
+    letter-spacing: -0.02em;
+    font-weight: 600;
+  }
+}
+
+@layer utilities {
+  .bg-gradient-hero { background: var(--gradient-hero); }
+  .bg-gradient-primary { background: var(--gradient-primary); }
+  .bg-gradient-subtle { background: var(--gradient-subtle); }
+  .shadow-elegant { box-shadow: var(--shadow-elegant); }
+  .shadow-glow { box-shadow: var(--shadow-glow); }
+  .shadow-card { box-shadow: var(--shadow-card); }
+  .shadow-cta { box-shadow: var(--shadow-cta); }
+  .text-balance { text-wrap: balance; }
+  .glass {
+    background: color-mix(in oklab, white 75%, transparent);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+  }
+
+  /* Primary CTA — corporate red, used sparingly */
+  .btn-cta {
+    background-color: var(--cta);
+    color: var(--cta-foreground);
+    box-shadow: var(--shadow-cta);
+    transition: background-color 200ms ease, transform 200ms ease, box-shadow 200ms ease;
+  }
+  .btn-cta:hover {
+    background-color: var(--cta-hover);
+    transform: translateY(-1px);
+  }
+
+  /* Secondary button — institutional blue outline */
+  .btn-outline-primary {
+    border: 1px solid color-mix(in oklab, var(--primary) 40%, transparent);
+    color: var(--primary);
+    background: transparent;
+    transition: all 200ms ease;
+  }
+  .btn-outline-primary:hover {
+    background-color: var(--primary);
+    color: var(--primary-foreground);
+  }
+
+  /* Link hover → corporate red */
+  .link-hover-cta {
+    transition: color 200ms ease;
+  }
+  .link-hover-cta:hover { color: var(--cta); }
+
+  /* Range slider — corporate style */
+  .range-cta {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 100%;
+    height: 6px;
+    background: var(--muted);
+    border-radius: 999px;
+    outline: none;
+  }
+  .range-cta::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 22px; height: 22px;
+    background: var(--cta);
+    border: 3px solid white;
+    border-radius: 50%;
+    box-shadow: var(--shadow-cta);
+    cursor: pointer;
+    transition: transform 150ms ease;
+  }
+  .range-cta::-webkit-slider-thumb:hover { transform: scale(1.1); }
+  .range-cta::-moz-range-thumb {
+    width: 22px; height: 22px;
+    background: var(--cta);
+    border: 3px solid white;
+    border-radius: 50%;
+    cursor: pointer;
+  }
+}
