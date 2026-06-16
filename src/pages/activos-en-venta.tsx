@@ -14,14 +14,14 @@ const activos: {
   id: string; tipo: Tipo; titulo: string; ciudad: string;
   precio: number; area: string; ref: string;
 }[] = [
-  { id: "A-101", tipo: "Casa", titulo: "Casa residencial 3 habitaciones", ciudad: "Santa Rosa de Copán", precio: 1850000, area: "180 m²", ref: "Lote 12, Col. Las Mercedes" },
-  { id: "A-102", tipo: "Terreno", titulo: "Terreno agrícola con acceso", ciudad: "Corquín, Copán", precio: 950000, area: "2 mz", ref: "Aldea El Naranjo" },
-  { id: "A-103", tipo: "Local", titulo: "Local comercial en zona céntrica", ciudad: "La Entrada, Copán", precio: 2200000, area: "120 m²", ref: "Avenida principal" },
-  { id: "A-104", tipo: "Vehículo", titulo: "Pickup 4x4 doble cabina", ciudad: "Santa Rosa de Copán", precio: 285000, area: "Modelo 2018", ref: "Placa C-XXXX" },
-  { id: "A-105", tipo: "Casa", titulo: "Casa de campo con terreno", ciudad: "La Esperanza, Intibucá", precio: 1450000, area: "240 m²", ref: "Salida a Yamaranguila" },
-  { id: "A-106", tipo: "Terreno", titulo: "Terreno urbanizable", ciudad: "San Marcos, Ocotepeque", precio: 680000, area: "1,500 m²", ref: "Sector residencial" },
-  { id: "A-107", tipo: "Local", titulo: "Bodega industrial", ciudad: "Quimistán, Santa Bárbara", precio: 1750000, area: "320 m²", ref: "Bulevar industrial" },
-  { id: "A-108", tipo: "Vehículo", titulo: "Camión liviano de carga", ciudad: "Santa Rosa de Copán", precio: 320000, area: "Modelo 2020", ref: "Placa C-YYYY" },
+  // { id: "A-101", tipo: "Casa", titulo: "Casa residencial 3 habitaciones", ciudad: "Santa Rosa de Copán", precio: 1850000, area: "180 m²", ref: "Lote 12, Col. Las Mercedes" },
+  // { id: "A-102", tipo: "Terreno", titulo: "Terreno agrícola con acceso", ciudad: "Corquín, Copán", precio: 950000, area: "2 mz", ref: "Aldea El Naranjo" },
+  // { id: "A-103", tipo: "Local", titulo: "Local comercial en zona céntrica", ciudad: "La Entrada, Copán", precio: 2200000, area: "120 m²", ref: "Avenida principal" },
+  // { id: "A-104", tipo: "Vehículo", titulo: "Pickup 4x4 doble cabina", ciudad: "Santa Rosa de Copán", precio: 285000, area: "Modelo 2018", ref: "Placa C-XXXX" },
+  // { id: "A-105", tipo: "Casa", titulo: "Casa de campo con terreno", ciudad: "La Esperanza, Intibucá", precio: 1450000, area: "240 m²", ref: "Salida a Yamaranguila" },
+  // { id: "A-106", tipo: "Terreno", titulo: "Terreno urbanizable", ciudad: "San Marcos, Ocotepeque", precio: 680000, area: "1,500 m²", ref: "Sector residencial" },
+  // { id: "A-107", tipo: "Local", titulo: "Bodega industrial", ciudad: "Quimistán, Santa Bárbara", precio: 1750000, area: "320 m²", ref: "Bulevar industrial" },
+  // { id: "A-108", tipo: "Vehículo", titulo: "Camión liviano de carga", ciudad: "Santa Rosa de Copán", precio: 320000, area: "Modelo 2020", ref: "Placa C-YYYY" },
 ];
 
 const fmt = (n: number) =>

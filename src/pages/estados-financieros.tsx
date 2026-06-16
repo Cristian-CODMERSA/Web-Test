@@ -13,12 +13,12 @@ const fadeUp = {
 // NOTE: Replace href with the actual PDF URLs when available.
 // Para publicar un PDF: súbelo a /public/docs/<archivo>.pdf y marca available: true.
 const estados: Array<{ period: string; type: string; file: string; available: boolean }> = [
-  { period: "Diciembre 2025", type: "Estados financieros auditados", file: "/docs/estados-financieros-2025-12.pdf", available: true },
-  { period: "Junio 2025", type: "Estados financieros semestrales", file: "/docs/estados-financieros-2025-06.pdf", available: false },
-  { period: "Diciembre 2024", type: "Estados financieros auditados", file: "/docs/estados-financieros-2024-12.pdf", available: false },
-  { period: "Junio 2024", type: "Estados financieros semestrales", file: "/docs/estados-financieros-2024-06.pdf", available: false },
-  { period: "Diciembre 2023", type: "Estados financieros auditados", file: "/docs/estados-financieros-2023-12.pdf", available: false },
-  { period: "Diciembre 2022", type: "Estados financieros auditados", file: "/docs/estados-financieros-2022-12.pdf", available: false },
+  { period: "Diciembre 2025", type: "Estados financieros", file: "/docs/estados-financieros-2025-12.pdf", available: false },
+  // { period: "Junio 2025", type: "Estados financieros semestrales", file: "/docs/estados-financieros-2025-06.pdf", available: false },
+  // { period: "Diciembre 2024", type: "Estados financieros auditados", file: "/docs/estados-financieros-2024-12.pdf", available: false },
+  // { period: "Junio 2024", type: "Estados financieros semestrales", file: "/docs/estados-financieros-2024-06.pdf", available: false },
+  // { period: "Diciembre 2023", type: "Estados financieros auditados", file: "/docs/estados-financieros-2023-12.pdf", available: false },
+  // { period: "Diciembre 2022", type: "Estados financieros auditados", file: "/docs/estados-financieros-2022-12.pdf", available: false },
 ];
 
 function EstadosFinancierosInner() {

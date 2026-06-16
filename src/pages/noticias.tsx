@@ -18,10 +18,11 @@ type Noticia = { cat: string; date: string; title: string; excerpt: string; imag
 const noticias: Noticia[] = [
   {
     cat: "Aniversario",
-    date: "15 de mayo de 2026",
+    date: "16 de mayo de 2026",
     title: "CODIMERSA celebra 31 años acompañando al occidente de Honduras",
     excerpt:
       "Tres décadas brindando soluciones financieras seguras, ágiles y accesibles para personas y empresas hondureñas. Gracias a la confianza de nuestros clientes seguimos creciendo con responsabilidad.",
+     image: "/news/31-aniversario.png", 
   },
   {
     cat: "Comunicado",
@@ -29,13 +30,15 @@ const noticias: Noticia[] = [
     title: "Tasas competitivas en depósitos a plazo fijo",
     excerpt:
       "Conoce nuestras tasas vigentes para certificados a plazo desde 3 hasta 24 meses. Haz crecer tu dinero con la seguridad de una institución supervisada por la CNBS.",
+    image: "/news/Deposito-plazo.jpg", 
   },
   {
     cat: "Educación",
     date: "Actualizado",
     title: "Alerta: nuevas modalidades de fraude digital",
     excerpt:
-      "Recuerda que CODIMERSA nunca te pedirá claves, PIN ni códigos por WhatsApp, SMS o correo. Aprende a identificar intentos de phishing y protege tu dinero.",
+      "Recuerda que CODIMERSA nunca te pedirá depositos ni transferencias, no se otorgan créditos en línea, SMS o correo. Aprende a identificar intentos de phishing y protege tu dinero.",
+    image: "/news/Fraudes.png", 
   },
   {
     cat: "Producto",
@@ -50,6 +53,7 @@ const noticias: Noticia[] = [
     title: "Horarios de atención al cliente",
     excerpt:
       "Lunes a viernes de 8:30 am a 4:30 pm. Sábados de 8:30 am a 12:00 pm. Domingos cerrado. Te atendemos en Santa Rosa de Copán, Corquín, La Entrada, Quimistán, La Esperanza y San Marcos.",
+    //  
   },
   {
     cat: "Activos en venta",

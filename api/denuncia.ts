@@ -87,7 +87,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
 
     const to =
       process.env.DENUNCIAS_RECEIVER ||
-      "contacto@codimersahn.com, cristian.aquino@codimersahn.com";
+      "cristian.aquino@codimersahn.com";
 
     await transporter.sendMail({
       from: `"Financiera CODIMERSA Web" <${user}>`,

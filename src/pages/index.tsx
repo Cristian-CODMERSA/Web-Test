@@ -70,7 +70,7 @@ const slides = [
 function HomeCarousel() {
   const [i, setI] = useState(0);
   useEffect(() => {
-    const t = setInterval(() => setI((v) => (v + 1) % slides.length), 5000);
+    const t = setInterval(() => setI((v) => (v + 1) % slides.length), 15000);
     return () => clearInterval(t);
   }, []);
   const slide = slides[i];
@@ -155,7 +155,7 @@ function HomeInner() {
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-24 pb-28 lg:pt-32 lg:pb-36 grid lg:grid-cols-2 gap-12 items-center">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }}>
             <span className="inline-flex items-center gap-2 rounded-full bg-white/10 border border-white/15 px-3 py-1.5 text-xs font-medium backdrop-blur-sm">
-              <Sparkles className="size-3.5" /> Institución financiera hondureña
+              Institución financiera hondureña
             </span>
             <h1 className="mt-6 text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-balance leading-[1.05]">
               Soluciones <span className="bg-gradient-to-r from-white to-primary-glow bg-clip-text text-transparent">inmediatas y seguras</span> para su inversión
@@ -208,7 +208,7 @@ function HomeInner() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14 grid grid-cols-2 lg:grid-cols-4 gap-8">
           {[
             { v: 31, suffix: "+", l: "Años de trayectoria", icon: Landmark },
-            { v: 50, suffix: "K+", l: "Clientes atendidos", icon: Users },
+            { v: 30, suffix: "K+", l: "Clientes atendidos", icon: Users },
             { v: 6, suffix: "", l: "Sucursales en Honduras", icon: Globe },
             { v: 98, suffix: "%", l: "Tasa de satisfacción", icon: ShieldCheck },
           ].map((s, i) => (
@@ -254,7 +254,7 @@ function HomeInner() {
               { icon: HandCoins, title: "Préstamos con fondos propios", desc: "Soluciones de crédito ágiles y flexibles respaldadas por Financiera CODIMERSA." },
               { icon: Landmark, title: "Préstamos RAP", desc: "Créditos del Régimen de Aportaciones Privadas (RAP) para afiliados." },
               { icon: PiggyBank, title: "Depósitos a Plazo Fijo", desc: "Haz crecer tu dinero con rendimientos competitivos y plazos a tu medida." },
-              { icon: Wallet, title: "Préstamos de consumo", desc: "Financiamiento personal para tus proyectos, salud, educación o imprevistos." },
+              { icon: Wallet, title: "Préstamos de consumo", desc: "Financiamiento para consolidar deudas, adquisición de vehículo, tratamientos médicos y clínicos." },
               { icon: Building2, title: "Créditos comerciales", desc: "Capital de trabajo e inversión para emprendedores, comerciantes y empresas." },
             ].map((s, i) => (
               <motion.div
@@ -291,7 +291,7 @@ function HomeInner() {
           </motion.div>
 
           {/* Bento dashboard grid */}
-          <div className="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+         <div className="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
             {/* Feature 1 — large card */}
             <motion.div
               {...fadeUp}
@@ -302,20 +302,31 @@ function HomeInner() {
                 <div className="size-14 rounded-2xl bg-gradient-primary grid place-items-center shadow-elegant">
                   <ShieldCheck className="size-7 text-white" />
                 </div>
-                <div className="rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary">Seguridad</div>
+                <div className="rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary">
+                  Seguridad
+                </div>
               </div>
-              <h3 className="mt-6 text-xl font-bold text-foreground">Protección bancaria de primer nivel</h3>
+
+              <h3 className="mt-6 text-xl font-bold text-foreground">
+                Protección de tus fondos y datos
+              </h3>
+
               <p className="mt-2 text-sm text-muted-foreground leading-relaxed max-w-md">
-                Tus fondos y datos están resguardados con los más altos estándares de seguridad informática y protocolos de cifrado de grado bancario.
+                Tus fondos y datos están resguardados con altos estándares de seguridad informática y protocolos de cifrado de nivel bancario.
               </p>
+
               <div className="mt-6 flex items-center gap-4">
                 {[
                   { v: 99.9, suffix: "%", l: "Uptime" },
                   { v: 256, suffix: "-bit", l: "Cifrado" },
                 ].map((b) => (
                   <div key={b.l} className="rounded-xl bg-secondary/60 px-4 py-3 text-center">
-                    <div className="text-lg font-bold text-navy"><AnimatedCounter target={b.v} suffix={b.suffix} /></div>
-                    <div className="text-[10px] uppercase tracking-wider text-muted-foreground font-semibold">{b.l}</div>
+                    <div className="text-lg font-bold text-navy">
+                      <AnimatedCounter target={b.v} suffix={b.suffix} />
+                    </div>
+                    <div className="text-[10px] uppercase tracking-wider text-muted-foreground font-semibold">
+                      {b.l}
+                    </div>
                   </div>
                 ))}
               </div>
@@ -330,12 +341,17 @@ function HomeInner() {
               <div className="size-12 rounded-xl bg-[var(--cta)]/10 grid place-items-center">
                 <Zap className="size-6 text-[var(--cta)]" />
               </div>
-              <h3 className="mt-5 text-lg font-bold text-foreground">Procesos ágiles</h3>
+
+              <h3 className="mt-5 text-lg font-bold text-foreground">
+                Procesos ágiles
+              </h3>
+
               <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
-                Aprobaciones rápidas sin burocracia excesiva. Respuestas en menos de 24 horas.
+                Gestionamos tus solicitudes con eficiencia, con tiempos de respuesta de hasta un mes como máximo según el tipo de trámite.
               </p>
+
               <div className="mt-5 text-3xl font-extrabold text-navy">
-                <AnimatedCounter target={24} suffix="h" />
+                <AnimatedCounter target={1} suffix=" Mes" />
               </div>
             </motion.div>
 
@@ -348,19 +364,29 @@ function HomeInner() {
               <div className="size-12 rounded-xl bg-primary/10 grid place-items-center">
                 <Headset className="size-6 text-primary" />
               </div>
-              <h3 className="mt-5 text-lg font-bold text-foreground">Atención cercana</h3>
+
+              <h3 className="mt-5 text-lg font-bold text-foreground">
+                Atención cercana
+              </h3>
+
               <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
                 Asesores que te conocen por nombre y entienden tus metas financieras.
               </p>
+
               <div className="mt-5 flex items-center gap-2">
                 <div className="flex -space-x-2">
-                  {["MA", "CR", "LF"].map((ini) => (
-                    <div key={ini} className="size-8 rounded-full bg-gradient-primary text-white text-[10px] font-bold grid place-items-center ring-2 ring-white">
+                  {["AA", "CB", "JM"].map((ini) => (
+                    <div
+                      key={ini}
+                      className="size-8 rounded-full bg-gradient-primary text-white text-[10px] font-bold grid place-items-center ring-2 ring-white"
+                    >
                       {ini}
                     </div>
                   ))}
                 </div>
-                <span className="text-xs text-muted-foreground font-medium">+50 asesores</span>
+                <span className="text-xs text-muted-foreground font-medium">
+                  +10 asesores
+                </span>
               </div>
             </motion.div>
 
@@ -373,10 +399,15 @@ function HomeInner() {
               <div className="size-12 rounded-xl bg-primary/10 grid place-items-center">
                 <BarChart3 className="size-6 text-primary" />
               </div>
-              <h3 className="mt-5 text-lg font-bold text-foreground">Tasas competitivas</h3>
+
+              <h3 className="mt-5 text-lg font-bold text-foreground">
+                Tasas competitivas
+              </h3>
+
               <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
                 Intereses favorables diseñados para maximizar tu ahorro o minimizar el costo de tu crédito.
               </p>
+
               <div className="mt-5 flex items-end gap-1 h-10">
                 {[35, 55, 40, 70, 50, 85, 65].map((h, i) => (
                   <div
@@ -397,10 +428,18 @@ function HomeInner() {
               <div className="size-12 rounded-xl bg-[var(--cta)]/10 grid place-items-center">
                 <Clock className="size-6 text-[var(--cta)]" />
               </div>
-              <h3 className="mt-5 text-lg font-bold text-foreground">Disponibilidad 24/7</h3>
+
+              <h3 className="mt-5 text-lg font-bold text-foreground">
+                Horario de atención
+              </h3>
+
               <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
-                Accede a tus cuentas y realiza operaciones cualquier día, a cualquier hora.
+                Te atendemos en nuestras oficinas de lunes a viernes y sábados hasta el mediodía.
               </p>
+
+              <div className="mt-3 text-xs text-muted-foreground">
+                Visítanos en horario laboral para realizar tus operaciones y consultas.
+              </div>
             </motion.div>
 
             {/* Feature 6 — large card */}
@@ -413,21 +452,30 @@ function HomeInner() {
                 <div className="size-14 rounded-2xl bg-gradient-primary grid place-items-center shadow-elegant">
                   <PiggyBank className="size-7 text-white" />
                 </div>
-                <div className="rounded-full bg-[var(--cta)]/10 px-3 py-1 text-xs font-semibold text-[var(--cta)]">Ahorro</div>
+                <div className="rounded-full bg-[var(--cta)]/10 px-3 py-1 text-xs font-semibold text-[var(--cta)]">
+                  Soluciones
+                </div>
               </div>
-              <h3 className="mt-6 text-xl font-bold text-foreground">Herramientas para hacer crecer tu dinero</h3>
+
+              <h3 className="mt-6 text-xl font-bold text-foreground">
+                Soluciones financieras para hacer crecer tu dinero
+              </h3>
+
               <p className="mt-2 text-sm text-muted-foreground leading-relaxed max-w-md">
-                Desde cuentas de ahorro con rendimientos hasta certificados a plazo e inversiones diversificadas.
+                Ofrecemos depósitos a plazo fijo, cuentas de ahorro y una variedad de créditos como consumo, vivienda y agro.
               </p>
+
               <div className="mt-6 grid grid-cols-3 gap-3">
                 {[
-                  { v: 4.5, suffix: "%", l: "Ahorro" },
-                  { v: 7.2, suffix: "%", l: "Certificado" },
-                  { v: 12, suffix: "%", l: "Inversión" },
+                  { l: "Ahorro" },
+                  { l: "Plazo fijo" },
+                  { l: "Créditos" },
                 ].map((b) => (
                   <div key={b.l} className="rounded-xl bg-secondary/60 px-3 py-3 text-center">
-                    <div className="text-base font-bold text-navy">{b.v}{b.suffix}</div>
-                    <div className="text-[10px] uppercase tracking-wider text-muted-foreground font-semibold">{b.l}</div>
+                    <div className="text-base font-bold text-navy">{b.l}</div>
+                    <div className="text-[10px] uppercase tracking-wider text-muted-foreground font-semibold">
+                      Productos
+                    </div>
                   </div>
                 ))}
               </div>
@@ -438,7 +486,7 @@ function HomeInner() {
 
 
       {/* TESTIMONIOS */}
-      <section className="py-24 lg:py-28">
+      {/* <section className="py-24 lg:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <motion.div {...fadeUp} className="max-w-2xl">
             <span className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Testimonios</span>
@@ -481,7 +529,7 @@ function HomeInner() {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* EDUCACION FINANCIERA */}
       <section className="bg-gradient-subtle py-24 lg:py-28">
@@ -494,7 +542,7 @@ function HomeInner() {
               Aprende a tomar mejores decisiones con tu dinero
             </h2>
             <p className="mt-4 text-muted-foreground text-lg leading-relaxed">
-              Guías prácticas sobre ahorro, presupuesto, manejo del crédito e inversión. Contenido pensado para el contexto hondureño.
+              Guías prácticas sobre ahorro, presupuesto, manejo del crédito e inversión. 
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <Link to="/educacion" className="btn-cta inline-flex items-center gap-2 rounded-full px-6 py-3.5 text-sm font-semibold">
@@ -535,7 +583,7 @@ function HomeInner() {
       </section>
 
       {/* ACTIVOS EVENTUALES */}
-      <section className="py-24 lg:py-28">
+      {/* <section className="py-24 lg:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <motion.div {...fadeUp} className="max-w-2xl">
             <span className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Activos eventuales</span>
@@ -575,7 +623,7 @@ function HomeInner() {
             </Link>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* NEWS + ESTADOS FINANCIEROS */}
       <section className="bg-gradient-subtle py-24 lg:py-28">
@@ -594,7 +642,7 @@ function HomeInner() {
             </div>
             <div className="mt-6 grid sm:grid-cols-2 gap-4">
               {[
-                { cat: "Aniversario", title: "31 años acompañando al occidente de Honduras", date: "15 may 2026" },
+                { cat: "Aniversario", title: "31 años acompañando al occidente de Honduras", date: "16 may 2026" },
                 { cat: "Comunicado", title: "Tasas competitivas en depósitos a plazo fijo", date: "Vigente" },
                 { cat: "Alerta", title: "Cuidado con nuevas modalidades de fraude digital", date: "Actualizado" },
                 { cat: "Producto", title: "Financiamiento BANHPROVI en todas las sucursales", date: "Vigente" },
@@ -666,10 +714,10 @@ export default function Home() {
   return (
     <>
       <Helmet>
-        <title>Financiera CODIMERSA — Soluciones financieras confiables para Honduras</title>
+        <title>Financiera CODIMERSA — Soluciones inmediatas y seguras para su inversión.</title>
         <meta name="description" content="Servicios financieros seguros, ágiles y accesibles para personas y empresas en Honduras." />
         <meta property="og:title" content="Financiera CODIMERSA" />
-        <meta property="og:description" content="Soluciones financieras confiables para Honduras." />
+        <meta property="og:description" content="Soluciones inmediatas y seguras para su inversión." />
         <meta property="og:url" content="https://codimersahn.com/" />
         <link rel="canonical" href="https://codimersahn.com/" />
       </Helmet>

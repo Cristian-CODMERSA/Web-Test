@@ -81,9 +81,7 @@ export function Footer() {
             <a href="https://www.facebook.com/financieracodimersasrc" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="size-10 grid place-items-center rounded-full bg-white/10 hover:bg-[var(--cta)] transition"><Instagram className="size-4" /></a>
             <a href="https://www.facebook.com/financieracodimersasrc" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="size-10 grid place-items-center rounded-full bg-white/10 hover:bg-[var(--cta)] transition"><Linkedin className="size-4" /></a>
           </div>
-          <p className="mt-3 text-xs text-white/60">
-            facebook.com/<span className="text-white/80">financieracodimersasrc</span>
-          </p>
+        
           <div className="mt-6 text-xs text-white/60 space-y-1">
             <p><Link to="/aviso-privacidad" className="hover:text-white">Aviso de privacidad</Link></p>
             <p><Link to="/terminos-condiciones" className="hover:text-white">Términos y condiciones</Link></p>

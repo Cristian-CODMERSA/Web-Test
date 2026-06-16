@@ -9,7 +9,7 @@ const services = [
   { icon: HandCoins, title: "Préstamos con fondos propios", desc: "Soluciones de crédito ágiles y flexibles respaldadas por Financiera CODIMERSA.", features: ["Aprobación rápida", "Plazos flexibles", "Atención personalizada"] },
   { icon: Landmark, title: "Préstamos RAP", desc: "Créditos del Régimen de Aportaciones Privadas (RAP) para afiliados, con tasas accesibles.", features: ["Tasas accesibles", "Para afiliados RAP", "Trámite sencillo"] },
   { icon: PiggyBank, title: "Depósitos a Plazo Fijo", desc: "Haz crecer tu dinero con rendimientos competitivos y plazos a tu medida.", features: ["Rendimientos competitivos", "Plazos a tu medida", "Seguridad garantizada"] },
-  { icon: Wallet, title: "Préstamos de consumo", desc: "Financiamiento personal para tus proyectos, salud, educación o imprevistos.", features: ["Uso libre", "Cuotas accesibles", "Respuesta ágil"] },
+  { icon: Wallet, title: "Préstamos de consumo", desc: "Financiamiento para consolidar deudas, adquisición de vehículo, tratamientos médicos y clínicos, educación o imprevistos.", features: ["Comprobante de Uso", "Cuotas accesibles", "Respuesta ágil"] },
   { icon: Building2, title: "Créditos comerciales", desc: "Capital de trabajo e inversión para emprendedores, comerciantes y empresas.", features: ["Capital de trabajo", "Asesoría financiera", "Planes a medida"] },
 ];
 

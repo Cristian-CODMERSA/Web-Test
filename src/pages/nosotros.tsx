@@ -4,7 +4,7 @@ import { Target, Eye, Heart, Award, Sparkles, Users, ShieldCheck, Building2, Tre
 import { SiteLayout } from "@/components/SiteLayout";
 
 const timeline = [
-  { year: "1995", t: "Fundación", d: "El 15 de mayo nace CODIMERSA — Corporación de Inversiones Mercantiles S.A. — con un capital inicial de 10 millones de lempiras y oficina principal en Santa Rosa de Copán." },
+  { year: "1995", t: "Fundación", d: "El 16 de mayo nace CODIMERSA — Corporación de Inversiones Mercantiles S.A. — con un capital inicial de 10 millones de lempiras y oficina principal en Santa Rosa de Copán." },
   { year: "1996", t: "Filial Corquín", d: "Apertura de la primera filial en Corquín, Copán, ampliando la cobertura en el occidente del país." },
   { year: "2012", t: "Filial Quimistán", d: "Apertura de la filial en Quimistán, Santa Bárbara." },
   { year: "2018", t: "Filial San Marcos", d: "Apertura de la filial en San Marcos, Ocotepeque." },

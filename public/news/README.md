@@ -15,6 +15,6 @@ Para usar una imagen, en `src/routes/noticias.tsx` añade el campo `image` a la 
   date: "10 de junio de 2026",
   title: "Título",
   excerpt: "Resumen...",
-  image: "/news/mi-imagen.jpg",
+  image: "/news/imagen.png",
 }
 ```
